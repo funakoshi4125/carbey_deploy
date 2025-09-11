@@ -34,6 +34,9 @@ const Contact: React.FC = () => {
         body: JSON.stringify(formData),
       });
 
+      console.log(res);
+
+
       const data = await res.json();
       console.log("サーバー応答:", data);
 
