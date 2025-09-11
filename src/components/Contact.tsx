@@ -36,6 +36,9 @@ const Contact: React.FC = () => {
       //   // body: JSON.stringify({ name: "Buddy", company: "CTN", email: "nightfurry2345@gmil.com", phone: "090-1234-5678", message: "Hello World" })
       // });
 
+      console.log("formData:", formData);
+
+
       const res = await fetch("https://script.google.com/macros/s/AKfycbzpa9FFd0XoIK8dmvjRkirQhlcal_CMpivrvtciFZ8i1H2UTJoS8qFV2Ydi-mVmhS0Wgg/exec", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
