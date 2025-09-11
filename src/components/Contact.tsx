@@ -29,7 +29,7 @@ const Contact: React.FC = () => {
 
     // ここに実際の送信処理を実装
     try {
-      const res = await fetch('api', {
+      const res = await fetch('/api', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData)
