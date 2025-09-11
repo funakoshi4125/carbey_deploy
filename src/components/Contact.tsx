@@ -27,27 +27,15 @@ const Contact: React.FC = () => {
     location.search.includes("type=document") ? formData.type = "document" : formData.type = "contact";
     console.log('フォーム送信:', formData);
 
-    // ここに実際の送信処理を実装
     try {
-      const res = await fetch('/api', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        // body: JSON.stringify(formData)
-        body: JSON.stringify({ name: "Buddy", company: "CTN", email: "nightfurry2345@gmil.com", phone: "090-1234-5678", message: "Hello World" })
+      const res = await fetch("/.netlify/functions/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
       });
 
-      console.log("formData:", formData);
-
-
-      // const res = await fetch("https://script.google.com/macros/s/AKfycbzpa9FFd0XoIK8dmvjRkirQhlcal_CMpivrvtciFZ8i1H2UTJoS8qFV2Ydi-mVmhS0Wgg/exec", {
-      //   method: "POST",
-      //   headers: { "Content-Type": "application/json" },
-      //   body: JSON.stringify(formData),
-      // });
-
       const data = await res.json();
-
-      console.log('サーバー応答:', data);
+      console.log("サーバー応答:", data);
 
       if (data.status === "success") {
         setStatus("Form submitted successfully!");
