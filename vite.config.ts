@@ -10,7 +10,7 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'https://script.google.com/macros/s/AKfycbzpa9FFd0XoIK8dmvjRkirQhlcal_CMpivrvtciFZ8i1H2UTJoS8qFV2Ydi-mVmhS0Wgg/exec',
+        target: 'https://script.google.com/macros/s/AKfycbzRnVAnw6ALKdpRkVsvWP_XY9DI3FZvBi-oCgnQ95SbddBNMpYFW3gFUDQCFJW-JBnt3Q/exec',
         changeOrigin: true,
         secure: false,
         rewrite: (path) => path.replace(/^\/api/, '')

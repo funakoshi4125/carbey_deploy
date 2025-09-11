@@ -5,6 +5,6 @@ publish = "dist"
 # Redirect all API calls to your Google Apps Script Web App
 [[redirects]]
 from = "/api/*"
-to = "https://script.google.com/macros/s/AKfycbzOP2lRA0mUmyVepYMjJpdhmD4T_fhYh1-sq_533I2ciR7GFT2xNxrJnYSHPxmJIOJSZQ/exec/:splat"
+to = "https://script.google.com/macros/s/AKfycbzRnVAnw6ALKdpRkVsvWP_XY9DI3FZvBi-oCgnQ95SbddBNMpYFW3gFUDQCFJW-JBnt3Q/exec/:splat"
 status = 200
 force = true
