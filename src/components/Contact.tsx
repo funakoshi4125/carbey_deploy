@@ -32,11 +32,11 @@ const Contact: React.FC = () => {
       const res = await fetch('/api', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData)
-        // body: JSON.stringify({ name: "Buddy", company: "CTN", email: "nightfurry2345@gmil.com", phone: "090-1234-5678", message: "Hello World" })
+        // body: JSON.stringify(formData)
+        body: JSON.stringify({ name: "Buddy", company: "CTN", email: "nightfurry2345@gmil.com", phone: "090-1234-5678", message: "Hello World" })
       });
 
-      console.log("formData:", res);
+      console.log("formData:", formData);
 
 
       // const res = await fetch("https://script.google.com/macros/s/AKfycbzpa9FFd0XoIK8dmvjRkirQhlcal_CMpivrvtciFZ8i1H2UTJoS8qFV2Ydi-mVmhS0Wgg/exec", {
@@ -44,7 +44,6 @@ const Contact: React.FC = () => {
       //   headers: { "Content-Type": "application/json" },
       //   body: JSON.stringify(formData),
       // });
-
 
       const data = await res.json();
 
