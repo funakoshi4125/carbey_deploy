@@ -24,7 +24,7 @@ const Contact: React.FC = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
-    location.search.includes("type=document") ? formData.type = "document" : formData.type = "contact";
+    // location.search.includes("type=document") ? formData.type = "document" : formData.type = "contact";
     console.log('フォーム送信:', formData);
 
     try {
